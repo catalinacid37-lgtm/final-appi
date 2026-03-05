@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Administrador de Usuarios</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <h1>🫧 Administrador de Usuarios</h1>
+      <button class="toggle-btn" onclick="toggleDarkMode()">⏾</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="admin.listarNombres()">Listar Nombres</button>
+      <button onclick="admin.buscarUsuarioBasico()">Info Básica</button>
+      <button onclick="admin.buscarDireccion()">Dirección</button>
+      <button onclick="admin.buscarInfoAvanzada()">Info Avanzada</button>
+      <button onclick="admin.listarCompanias()">Compañías</button>
+      <button onclick="admin.listarOrdenados()">Ordenar A-Z</button>
+    </div>
+
+    <div class="card">
+      <h2> 📑 </h2>Resultados</h2>
+      <pre id="resultado"></pre>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
